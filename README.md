@@ -1,5 +1,8 @@
 <div align="center">
 
+[![Support / Tip](https://img.shields.io/badge/Support%20/%20Tip-Buy%20Me%20a%20Coffee-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/amsoulness)
+
+
 <img src="assets/aslns-cinematic.gif" alt="AMSOULNESS cinematic animated header" width="100%" />
 
 # Emmanuel Cherian 👋
@@ -139,3 +142,8 @@ I completed a cybersecurity internship with **Adzink Studio** in 2026. I like pr
 <sub>Made with curiosity, creative energy, and a heroic number of open tabs.</sub>
 
 </div>
+
+
+## Support Development
+
+If you find this project useful, you can [support its development](https://buymeacoffee.com/amsoulness). Thanks for visiting!

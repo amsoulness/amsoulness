@@ -10,6 +10,7 @@
 | --- | --- |
 | Moving images made from characters | [Browse the ASCII gallery](https://github.com/amsoulness/aslns-ascii-art/blob/main/PREVIEWS.md) |
 | Tools you can use from your browser | [Open the lab](https://aslns.online/tools) · [Explore the portfolio source](https://github.com/amsoulness/portfolio) |
+| My Android music app | [Explore AMBIO](https://github.com/amsoulness/AMBIO) · [Downloads & release notes](https://github.com/amsoulness/AMBIO/releases) |
 | The WhatsApp bot | [Read the framework guide](https://github.com/amsoulness/amsoulness-md) · [See how the deployment image is built](https://github.com/amsoulness/aslns-bot-deploy) |
 
 ### BCA student · aspiring developer · self-taught video editor · browser-tab collector
@@ -28,7 +29,7 @@
 
 Hi! I’m **Emmanuel**, based in Kerala, India, studying for a **Bachelor of Computer Applications** (expected 2027).
 
-I like building practical web experiences, learning how software works, and making creative projects with code. I’m especially interested in **software development, cybersecurity, automation, and cinematic editing**.
+I develop **[AMBIO](https://github.com/amsoulness/AMBIO)**, build practical web experiences, explore automation, and create cinematic video edits. I’m especially interested in **software development, cybersecurity, automation, and cinematic editing**.
 
 | Current stats | Details |
 | --- | --- |
@@ -42,6 +43,18 @@ I like building practical web experiences, learning how software works, and maki
 <div align="center">
 <img src="assets/aslns-marquee.gif" alt="AMSOULNESS animated creative motto" width="100%" />
 </div>
+
+## 🎵 AMBIO
+
+**Your sound. Your people. One place.**
+
+My Android music app combines music discovery, playlists, offline downloads and synchronized lyrics. I develop AMBIO’s branding and custom integrations on top of **Echo Music** and **Synkplay**, with credits to the original projects and contributors.
+
+- **Platform:** Android 8.0 or newer; currently a test preview.
+- **Watch Together:** Currently under construction.
+- **Source:** [amsoulness/AMBIO](https://github.com/amsoulness/AMBIO)
+- **Download:** [Releases and installation details](https://github.com/amsoulness/AMBIO/releases)
+- **Contact:** [Discord — amsoulness](https://discord.com/users/990879802686840842)
 
 ## 🧰 The ASLNS Tool Lab
 

@@ -9,7 +9,9 @@
 | If you came for… | Start here |
 | --- | --- |
 | Moving images made from characters | [Browse the ASCII gallery](https://github.com/amsoulness/aslns-ascii-art/blob/main/PREVIEWS.md) |
-| Tools you can use from your browser | [Open the lab](https://aslns.online/tools) · [Explore the portfolio source](https://github.com/amsoulness/portfolio) |
+| My portfolio website | [Visit AMSOULNESS / ASLNS](https://aslns.online) · [Portfolio source](https://github.com/amsoulness/portfolio) |
+| My projects | [ASLNS ASCII Art](https://github.com/amsoulness/aslns-ascii-art) · [AMBIO](https://github.com/amsoulness/AMBIO) · [Amsoulness MD](https://github.com/amsoulness/amsoulness-md) |
+| Browser tools | [Open the ASLNS Tool Lab](https://aslns.online/tools) |
 | My Android music app | [Explore AMBIO](https://github.com/amsoulness/AMBIO) · [Downloads & release notes](https://github.com/amsoulness/AMBIO/releases) |
 | The WhatsApp bot | [Read the framework guide](https://github.com/amsoulness/amsoulness-md) · [See how the deployment image is built](https://github.com/amsoulness/aslns-bot-deploy) |
 
@@ -43,6 +45,13 @@ I develop **[AMBIO](https://github.com/amsoulness/AMBIO)**, build practical web 
 <div align="center">
 <img src="assets/aslns-marquee.gif" alt="AMSOULNESS animated creative motto" width="100%" />
 </div>
+
+## 🧩 My projects
+
+- [**ASLNS ASCII Art**](https://github.com/amsoulness/aslns-ascii-art) — an ASCII art and character gallery project.
+- [**AMBIO**](https://github.com/amsoulness/AMBIO) — my Android music app project.
+- [**Amsoulness MD**](https://github.com/amsoulness/amsoulness-md) — my WhatsApp bot project.
+- [**Portfolio**](https://github.com/amsoulness/portfolio) — source code for [aslns.online](https://aslns.online).
 
 ## 🎵 AMBIO
 

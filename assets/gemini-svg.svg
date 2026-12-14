@@ -1,0 +1,16 @@
+<svg width="100%" height="96" viewBox="0 0 920 96" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Keep creating. Keep experimenting. Keep shipping.">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050507" />
+      <stop offset="30%" stop-color="#8B1E41" />
+      <stop offset="70%" stop-color="#D6B26E" />
+      <stop offset="100%" stop-color="#050507" />
+    </linearGradient>
+  </defs>
+  <rect width="920" height="96" rx="12" fill="#0C0C10" stroke="#26221C" stroke-width="1.2" />
+  <path d="M0 68 Q 230 42, 460 68 T 920 68 L 920 96 L 0 96 Z" fill="url(#footGrad)" opacity="0.55">
+    <animate attributeName="d" values="M0 68 Q 230 42, 460 68 T 920 68 L 920 96 L 0 96 Z;M0 68 Q 230 88, 460 64 T 920 68 L 920 96 L 0 96 Z;M0 68 Q 230 42, 460 68 T 920 68 L 920 96 L 0 96 Z" dur="5s" repeatCount="indefinite" />
+  </path>
+  <text x="460" y="38" text-anchor="middle" font-family="&#39;Segoe UI&#39;, system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#F4F1EA">KEEP CREATING • KEEP EXPERIMENTING • KEEP SHIPPING ✦</text>
+  <text x="460" y="60" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#D6B26E">aslns.online  |  github.com/amsoulness  |  buymeacoffee.com/amsoulness</text>
+</svg>

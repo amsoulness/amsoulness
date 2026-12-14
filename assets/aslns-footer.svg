@@ -1,0 +1,9 @@
+<svg width="980" height="122" viewBox="0 0 980 122" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AMSOULNESS // ASLNS Footer">
+  <rect x="0" y="0" width="980" height="122" rx="14" fill="#09090D" stroke="#D6B26E" stroke-width="1.5"/>
+  <line x1="80" y1="92" x2="900" y2="92" stroke="#D6B26E" stroke-width="2"/>
+  <circle cx="80" cy="92" r="4" fill="#E02D3C">
+    <animate attributeName="cx" values="80;900;80" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="490" y="44" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="900" letter-spacing="2" fill="#F4F1EA">KEEP CREATING • KEEP EXPERIMENTING • KEEP SHIPPING ✦</text>
+  <text x="490" y="70" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#D6B26E">https://www.aslns.online/ | github.com/amsoulness | buymeacoffee.com/amsoulness</text>
+</svg>

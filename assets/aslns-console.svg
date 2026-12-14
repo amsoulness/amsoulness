@@ -1,0 +1,16 @@
+<svg width="980" height="148" viewBox="0 0 980 148" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagnostic Console Telemetry">
+  <rect x="0" y="0" width="980" height="148" rx="14" fill="#08080C" stroke="#D6B26E" stroke-width="1.5"/>
+  <circle cx="34" cy="26" r="5.5" fill="#E02D3C"/>
+  <circle cx="52" cy="26" r="5.5" fill="#FFDD00"/>
+  <circle cx="70" cy="26" r="5.5" fill="#2DD4A0"/>
+  <text x="92" y="30" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#C4BEB2">session@aslns.online — scientific status console &amp; incident tracker</text>
+  <rect x="820" y="15" width="132" height="22" rx="11" fill="#14121C" stroke="#D6B26E" stroke-width="1.2"/>
+  <text x="886" y="30" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#D6B26E">37 TABS (PROBABLY)</text>
+
+  <text x="30" y="62" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#D6B26E">$ run diagnostics --css-mobile --sleep-check</text>
+  <text x="30" y="88" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.5" fill="#F4F1EA">IDEAS: LOADING | BUG: REPRODUCED | CSS: LOOKS DIFFERENT ON MOBILE | SLEEP: NOT FOUND</text>
+  <text x="30" y="114" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#8BB6FF">INCIDENT_09: "Change 1 button color" → rebuilt whole section; radius 2px off; "Looks good now" (for 11 mins)</text>
+  <rect x="742" y="103" width="8" height="14" fill="#D6B26E">
+    <animate attributeName="opacity" values="1;0;1" dur="0.85s" repeatCount="indefinite"/>
+  </rect>
+</svg>

@@ -1,0 +1,32 @@
+<svg width="100%" height="118" viewBox="0 0 960 118" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Build and Edit Pipeline">
+  <rect width="960" height="118" rx="14" fill="#0B0B0F" stroke="#26232E" stroke-width="1.2"/>
+  <text x="32" y="32" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#D6B26E">EXECUTION LOOP // CODE &amp; MOTION PIPELINE</text>
+
+  <!-- Connecting Track -->
+  <line x1="90" y1="74" x2="870" y2="74" stroke="#2C2836" stroke-width="2.5"/>
+  <circle cx="90" cy="74" r="4.5" fill="#4F8CFF">
+    <animate attributeName="cx" values="90;870;90" dur="5.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Stage Nodes -->
+  <g transform="translate(90, 74)">
+    <rect x="-46" y="-17" width="92" height="34" rx="8" fill="#14131B" stroke="#4F8CFF" stroke-width="1.2"/>
+    <text y="5" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#F4F1EA">01. IDEA</text>
+  </g>
+  <g transform="translate(285, 74)">
+    <rect x="-54" y="-17" width="108" height="34" rx="8" fill="#14131B" stroke="#D6B26E" stroke-width="1.2"/>
+    <text y="5" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#F4F1EA">02. PROTOTYPE</text>
+  </g>
+  <g transform="translate(480, 74)">
+    <rect x="-56" y="-17" width="112" height="34" rx="8" fill="#14131B" stroke="#E02D3C" stroke-width="1.2"/>
+    <text y="5" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#F4F1EA">03. 5-MIN TWEAK</text>
+  </g>
+  <g transform="translate(675, 74)">
+    <rect x="-52" y="-17" width="104" height="34" rx="8" fill="#14131B" stroke="#2DD4A0" stroke-width="1.2"/>
+    <text y="5" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#F4F1EA">04. POLISH</text>
+  </g>
+  <g transform="translate(870, 74)">
+    <rect x="-46" y="-17" width="92" height="34" rx="8" fill="#14131B" stroke="#D6B26E" stroke-width="1.5"/>
+    <text y="5" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#D6B26E">05. SHIP</text>
+  </g>
+</svg>

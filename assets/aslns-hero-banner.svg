@@ -1,0 +1,106 @@
+<svg width="100%" height="240" viewBox="0 0 960 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AMSOULNESS // ASLNS Session Hub">
+  <defs>
+    <linearGradient id="obsidianGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050507"/>
+      <stop offset="38%" stop-color="#121018"/>
+      <stop offset="76%" stop-color="#473617"/>
+      <stop offset="100%" stop-color="#D6B26E"/>
+    </linearGradient>
+    <linearGradient id="beamSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D6B26E" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFF0C7" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#D6B26E" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D6B26E" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#D6B26E" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="microGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D6B26E" stroke-opacity="0.075" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="240" rx="16" fill="url(#obsidianGold)"/>
+  <rect width="960" height="240" rx="16" fill="url(#microGrid)"/>
+  <ellipse cx="130" cy="120" rx="135" ry="110" fill="url(#amberGlow)"/>
+
+  <!-- Corner Brackets -->
+  <path d="M18 36 V18 H36" fill="none" stroke="#D6B26E" stroke-opacity="0.55" stroke-width="1.5"/>
+  <path d="M924 18 H942 V36" fill="none" stroke="#D6B26E" stroke-opacity="0.55" stroke-width="1.5"/>
+  <path d="M18 204 V222 H36" fill="none" stroke="#D6B26E" stroke-opacity="0.55" stroke-width="1.5"/>
+  <path d="M924 222 H942 V204" fill="none" stroke="#D6B26E" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <!-- Left Orbital Assembly -->
+  <g transform="translate(130, 120)">
+    <circle r="68" fill="none" stroke="#D6B26E" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="4 6">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="50" fill="none" stroke="#D6B26E" stroke-opacity="0.35" stroke-width="1.3" stroke-dasharray="14 8">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="32" fill="none" stroke="#F4F1EA" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="3 5">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Orbiting Satellite Node -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7.5s" repeatCount="indefinite"/>
+      <circle cx="50" cy="0" r="4" fill="#F5DFB0"/>
+    </g>
+    <!-- Core Diamond -->
+    <polygon points="0,-18 18,0 0,18 -18,0" fill="#0B0B0F" stroke="#D6B26E" stroke-width="2">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="11s" repeatCount="indefinite"/>
+    </polygon>
+    <circle r="5" fill="#D6B26E">
+      <animate attributeName="r" values="3.5;6.5;3.5" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Typography Stack -->
+  <text x="234" y="82" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="36" font-weight="800" letter-spacing="3.5" fill="#F4F1EA">AMSOULNESS // ASLNS</text>
+  <text x="236" y="114" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="1.6" fill="#D6B26E">EMMANUEL CHERIAN (@FT.ASLNS)  •  AI &amp; ML  ×  FULL-STACK  ×  CINEMA</text>
+  <text x="236" y="141" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#D8D2C7">https://www.aslns.online/   |   KERALA, INDIA   |   BCA (HONOURS) AI &amp; ML '27</text>
+
+  <!-- Live Status Pill Inside SVG -->
+  <rect x="236" y="156" width="176" height="24" rx="12" fill="#0A0A0E" stroke="#D6B26E" stroke-opacity="0.5" stroke-width="1"/>
+  <circle cx="251" cy="168" r="4" fill="#2DD4A0">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="263" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#F4F1EA">SESSION NODE // LIVE</text>
+
+  <rect x="422" y="156" width="214" height="24" rx="12" fill="#0A0A0E" stroke="#4F8CFF" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="435" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#9EC2FF">ADZINK SEC '26 • MGU AI &amp; ML</text>
+
+  <!-- Sweeping Gold Scanline -->
+  <rect x="236" y="196" width="540" height="2" rx="1" fill="#242019"/>
+  <rect x="236" y="195.5" width="150" height="3" rx="1.5" fill="url(#beamSweep)">
+    <animate attributeName="x" values="236;626;236" dur="4.4s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Right Equalizer Bars -->
+  <g transform="translate(812, 62)" fill="#D6B26E">
+    <rect x="0" y="24" width="5" height="68" rx="2.5" opacity="0.5">
+      <animate attributeName="height" values="22;96;34;82;22" dur="1.7s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="54;12;46;20;54" dur="1.7s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="15" y="14" width="5" height="88" rx="2.5" opacity="0.72">
+      <animate attributeName="height" values="76;26;104;42;76" dur="1.4s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="22;48;8;38;22" dur="1.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="30" y="18" width="5" height="80" rx="2.5" opacity="0.92">
+      <animate attributeName="height" values="42;108;32;86;42" dur="1.85s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="40;6;46;16;40" dur="1.85s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="45" y="28" width="5" height="60" rx="2.5" opacity="0.75">
+      <animate attributeName="height" values="88;30;74;24;88" dur="1.35s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="16;46;24;50;16" dur="1.35s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="60" y="20" width="5" height="74" rx="2.5" opacity="0.55">
+      <animate attributeName="height" values="48;84;26;94;48" dur="1.65s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="36;18;48;12;36" dur="1.65s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="75" y="26" width="5" height="62" rx="2.5" opacity="0.45">
+      <animate attributeName="height" values="64;36;80;28;64" dur="1.55s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="26;42;18;48;26" dur="1.55s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg width="100%" height="230" viewBox="0 0 980 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bento Matrix: AI & ML, ASLNS Ecosystem, Cinema & 3D, Security & Craft">
+  <defs>
+    <linearGradient id="bentoFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#121118"/>
+      <stop offset="100%" stop-color="#08080C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: AI, ML & Core Code -->
+  <rect x="16" y="14" width="466" height="96" rx="14" fill="url(#bentoFill)" stroke="#4F8CFF" stroke-opacity="0.65" stroke-width="1.5"/>
+  <circle cx="42" cy="40" r="5.5" fill="#4F8CFF">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="56" y="45" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#8BB6FF">01 // AI, ML &amp; SOFTWARE ENGINEERING</text>
+  <text x="36" y="70" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#F4F1EA">BCA (Honours) AI &amp; ML @ Al-Azhar College / MGU (2024–2027)</text>
+  <text x="36" y="92" font-family="ui-monospace, monospace" font-size="11.5" fill="#CFC8BC">Python • Java • C • JS • TS • HTML • CSS • Node.js • NLP &amp; ML</text>
+
+  <!-- Card 2: ASLNS.ONLINE & Session Studio -->
+  <rect x="498" y="14" width="466" height="96" rx="14" fill="url(#bentoFill)" stroke="#D6B26E" stroke-opacity="0.7" stroke-width="1.5"/>
+  <circle cx="524" cy="40" r="5.5" fill="#D6B26E">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="538" y="45" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#D6B26E">02 // ASLNS.ONLINE, SESSION &amp; TOOL LAB</text>
+  <text x="518" y="70" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#F4F1EA">Session Studio (/session, /deploy, /plugins) + 5 Browser Tool Lab Apps</text>
+  <text x="518" y="92" font-family="ui-monospace, monospace" font-size="11.5" fill="#CFC8BC">React + TS + Vite • AMBIO (Android) • ASLNS ASCII Art • Amsoulness MD</text>
+
+  <!-- Card 3: Cinema, VFX & 3D -->
+  <rect x="16" y="122" width="466" height="94" rx="14" fill="url(#bentoFill)" stroke="#E02D3C" stroke-opacity="0.65" stroke-width="1.5"/>
+  <circle cx="42" cy="148" r="5.5" fill="#E02D3C">
+    <animate attributeName="r" values="4;7;4" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="56" y="153" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#FF7A85">03 // CINEMA, MOTION GRAPHICS &amp; 3D</text>
+  <text x="36" y="178" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#F4F1EA">Cinematic edits, anime &amp; web-series cuts, reels, pacing &amp; visual craft</text>
+  <text x="36" y="200" font-family="ui-monospace, monospace" font-size="11.5" fill="#CFC8BC">After Effects • DaVinci Resolve • Blender • Photoshop • Podcast</text>
+
+  <!-- Card 4: Cyber Security & Field Ops -->
+  <rect x="498" y="122" width="466" height="94" rx="14" fill="url(#bentoFill)" stroke="#2DD4A0" stroke-opacity="0.65" stroke-width="1.5"/>
+  <circle cx="524" cy="148" r="5.5" fill="#2DD4A0">
+    <animate attributeName="r" values="7;4;7" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="538" y="153" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#63F0C2">04 // SECURITY, LANGUAGES &amp; SHIP LOOP</text>
+  <text x="518" y="178" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#F4F1EA">Cyber Security Internship @ Adzink Studio (2026) • Kerala, India</text>
+  <text x="518" y="200" font-family="ui-monospace, monospace" font-size="11.5" fill="#CFC8BC">English • Malayalam • Hindi • Tamil • 37 Tabs &amp; Tiny CSS Tweaks</text>
+</svg>

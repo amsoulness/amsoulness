@@ -25,13 +25,8 @@
 <a href="https://www.linkedin.com/in/emmanuel-cherian-525714379">
   <img src="https://img.shields.io/badge/LINKEDIN-EMMANUEL%20CHERIAN-2DD4A0?style=for-the-badge&logo=linkedin&logoColor=050507" alt="LinkedIn" />
 </a>
-<a href="https://buymeacoffee.com/amsoulness">
-  <img src="https://img.shields.io/badge/COFFEE-AMSOULNESS-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=amsoulness&style=for-the-badge&color=D6B26E&label=PROFILE+VIEWS" alt="Profile Views" />
+<a href="https://www.aslns.online/buymeashake">
+  <img src="https://img.shields.io/badge/SHAKE-AMSOULNESS-FFDD00?style=for-the-badge&style=for-the-badge&color=D6B26E&label=PROFILE+VIEWS" alt="Profile Views" />
 
 </div>
 
